@@ -8,6 +8,11 @@
 
   const CHECKOUT = 'https://olive-locust-173119.hostingersite.com/license-server-wp-post/checkout.php';
 
+  const navCtaBtn = document.getElementById('nav-cta-btn');
+  if (navCtaBtn) {
+    navCtaBtn.href = CHECKOUT;
+  }
+
   /* ── Hero Background Crossfade ──────────────────────────────── */
   (function initHeroBg() {
     const slides = document.querySelectorAll('.hero-bg-slide');
