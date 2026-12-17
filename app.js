@@ -6,7 +6,7 @@
 (function () {
   'use strict';
 
-  const CHECKOUT = 'https://olive-locust-173119.hostingersite.com/license-server-wp-post/checkout.php';
+  const CHECKOUT = 'https://radiant-purple-rhinoceros-92.hostingersite.com/checkout.php';
 
   const navCtaBtn = document.getElementById('nav-cta-btn');
   if (navCtaBtn) {
